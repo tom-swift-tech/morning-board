@@ -1,42 +1,46 @@
 {
-  "last_updated": "2026-11-28T12:39:00Z",
+  "last_updated": "2026-11-29T12:37:49Z",
   "topics": [
     {
-      "title": "llama.cpp b12828: Inkling 2 tau fix (#33186)",
-      "why": "Undoes a CPU-offload regression from #33060; author +23-26% tg on GB10, ~+1% on RTX 5090. Upgrade past b12793 to b12828+.",
+      "title": "Kaitchup 'dondon' Inkling 2 Mini GGUFs at ~8/10/12 GB",
+      "why": "2/3-bit Inkling 2 Mini quants; author says all within noise of BF16 on GPQA Diamond; needs llama.cpp b12642+",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/33186",
-          "author": "anujj"
+          "url": "https://huggingface.co/kaitchup/Inkling-2-Mini-dondon-GGUF",
+          "author": "kaitchup"
+        },
+        {
+          "url": "https://kaitchup.substack.com/p/inkling-2-mini-in-8-gb-and-hy4-flash",
+          "author": "Benjamin Marie"
         }
       ]
     },
     {
-      "title": "Ollama v0.40.19 stable",
-      "why": "Faster Inkling 2 short histories, draft proposals, conv snapshots; MLX Engram buffer compaction.",
+      "title": "llama.cpp tokenizer speedup (#33164, b12842)",
+      "why": "Author: llama-bpe tokenize -40%, qwen2 -18% on 180KB text",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
-          "author": "ollama"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/33164",
+          "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "ggml FP8/NVFP4 quant scales (#28898, b12818)",
-      "why": "Direct conversion of many FP8/NVFP4 safetensors models; CUDA only for now.",
+      "title": "llama.cpp K2 Horizon tool calls inside thinking (#32993, b12830)",
+      "why": "Tool calls in unclosed reasoning blocks now execute instead of being dropped",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/28898",
-          "author": "0cc4m"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/32993",
+          "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "Falcon 9 USSF-380 tonight from Vandenberg",
-      "why": "Window opens Sat 10:39pm CT; booster's 27th flight; backup Sun 8:26pm CT.",
+      "title": "Falcon 9 USSF-380 scrubbed, retry Sun 8:26pm CT",
+      "why": "Vandenberg SLC-4E, B1082 27th flight",
       "engagement": 0,
       "posts": [
         {
