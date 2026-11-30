@@ -1,51 +1,55 @@
 {
-  "last_updated": "2026-11-29T12:37:49Z",
+  "last_updated": "2026-11-30T11:37:47Z",
   "topics": [
     {
-      "title": "Kaitchup 'dondon' Inkling 2 Mini GGUFs at ~8/10/12 GB",
-      "why": "2/3-bit Inkling 2 Mini quants; author says all within noise of BF16 on GPQA Diamond; needs llama.cpp b12642+",
+      "title": "Verre-26B-A3B-Preview: Apache-2.0 Inkling 2 Mini post-train with official GGUFs",
+      "why": "Moeru AI's less-preachy Inkling 2 Mini tune; MXFP4_MOE 14.8GB / Q4_K_M 17.5GB GGUFs with mmproj + DSpark drafter (Nov 29).",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://huggingface.co/kaitchup/Inkling-2-Mini-dondon-GGUF",
-          "author": "kaitchup"
+          "url": "https://blog.moeru.ai/introducing-verre/",
+          "author": "moeru-ai"
         },
         {
-          "url": "https://kaitchup.substack.com/p/inkling-2-mini-in-8-gb-and-hy4-flash",
-          "author": "Benjamin Marie"
+          "url": "https://huggingface.co/moeru-ai/Verre-26B-A3B-Preview-1129-GGUF",
+          "author": "moeru-ai"
         }
       ]
     },
     {
-      "title": "llama.cpp tokenizer speedup (#33164, b12842)",
-      "why": "Author: llama-bpe tokenize -40%, qwen2 -18% on 180KB text",
+      "title": "llama.cpp server: --json-schema now works with reasoning models",
+      "why": "#31862 (b12853) routes the schema through the chat parser so structured output respects the template and thinking blocks.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/33164",
-          "author": "ggml-org/llama.cpp"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/31862",
+          "author": "ggml-org"
         }
       ]
     },
     {
-      "title": "llama.cpp K2 Horizon tool calls inside thinking (#32993, b12830)",
-      "why": "Tool calls in unclosed reasoning blocks now execute instead of being dropped",
+      "title": "Falcon 9 launched USSF-380 from Vandenberg",
+      "why": "Sun 10:22pm CT after Saturday scrub; B1082 27th flight, landed on OCISLY.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/32993",
-          "author": "ggml-org/llama.cpp"
-        }
-      ]
-    },
-    {
-      "title": "Falcon 9 USSF-380 scrubbed, retry Sun 8:26pm CT",
-      "why": "Vandenberg SLC-4E, B1082 27th flight",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://www.spacex.com/launches/ussf380",
+          "url": "https://www.spacex.com/launches/ussf380/",
           "author": "SpaceX"
+        }
+      ]
+    },
+    {
+      "title": "Starlink: NTIA no-subsidy state agreements; SpaceX denies Iran report",
+      "why": "SpaceX turned down ~$738M in BEAD subsidies under new NTIA framework; also called WaPo Iran-Starlink report false (Nov 29).",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://www.1011now.com/2026/11/29/feds-offer-new-agreement-framework-states-working-with-satellite-providers-broadband-program/",
+          "author": "1011now"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+          "author": "CNBC"
         }
       ]
     }
