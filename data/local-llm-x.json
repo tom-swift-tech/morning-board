@@ -1,55 +1,62 @@
 {
-  "last_updated": "2026-11-30T11:37:47Z",
+  "last_updated": "2026-12-01T11:33:21Z",
   "topics": [
     {
-      "title": "Verre-26B-A3B-Preview: Apache-2.0 Inkling 2 Mini post-train with official GGUFs",
-      "why": "Moeru AI's less-preachy Inkling 2 Mini tune; MXFP4_MOE 14.8GB / Q4_K_M 17.5GB GGUFs with mmproj + DSpark drafter (Nov 29).",
+      "title": "llama.cpp b12892: CUDA quantized-KV decode fix with --kv-unified",
+      "why": "Vec flash-attn reads K/V via kv_rows; author bench q8_0 KV with 34k idle tokens 7.97 -> 3.02 ms/token (NVIDIA only). Tip b12894.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://blog.moeru.ai/introducing-verre/",
-          "author": "moeru-ai"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/32520",
+          "author": "ggml-org/llama.cpp"
+        }
+      ]
+    },
+    {
+      "title": "T-Decision-1: Apache-2.0 local decision models (0.8B-27B, GGUF)",
+      "why": "Label-choice models with calibrated probabilities and a llama-server recipe.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://huggingface.co/blog/t-tech/t-decision-1",
+          "author": "t-tech"
+        }
+      ]
+    },
+    {
+      "title": "Cursor is now Grok Build",
+      "why": "Rewritten Agents Window (open beta), TUI gets Cursor harness + third-party models; @Build tag from Dec 7.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://grok.com/news/cursor-is-now-grok-build",
+          "author": "Grok"
         },
         {
-          "url": "https://huggingface.co/moeru-ai/Verre-26B-A3B-Preview-1129-GGUF",
-          "author": "moeru-ai"
+          "url": "https://x.com/build/status/2127470300136964424",
+          "author": "@build"
         }
       ]
     },
     {
-      "title": "llama.cpp server: --json-schema now works with reasoning models",
-      "why": "#31862 (b12853) routes the schema through the chat parser so structured output respects the template and thinking blocks.",
+      "title": "llama.cpp master: Apertus v1.5 text support",
+      "why": "#32880 adds 8B/70B text, thinking and tool calling; lands in next tagged build after b12894.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/31862",
-          "author": "ggml-org"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/32880",
+          "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "Falcon 9 launched USSF-380 from Vandenberg",
-      "why": "Sun 10:22pm CT after Saturday scrub; B1082 27th flight, landed on OCISLY.",
+      "title": "SpaceX next: Falcon 9 NROL-132",
+      "why": "Vandenberg, window opens Thu Dec 3 2:16pm CT; CHORUS Fri 6:55am CT.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://www.spacex.com/launches/ussf380/",
+          "url": "https://www.spacex.com/launches/nrol132",
           "author": "SpaceX"
-        }
-      ]
-    },
-    {
-      "title": "Starlink: NTIA no-subsidy state agreements; SpaceX denies Iran report",
-      "why": "SpaceX turned down ~$738M in BEAD subsidies under new NTIA framework; also called WaPo Iran-Starlink report false (Nov 29).",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://www.1011now.com/2026/11/29/feds-offer-new-agreement-framework-states-working-with-satellite-providers-broadband-program/",
-          "author": "1011now"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-          "author": "CNBC"
         }
       ]
     }
