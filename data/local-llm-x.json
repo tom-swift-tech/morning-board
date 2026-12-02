@@ -1,62 +1,47 @@
 {
-  "last_updated": "2026-12-01T11:33:21Z",
+  "last_updated": "2026-12-02T11:34:24Z",
   "topics": [
     {
-      "title": "llama.cpp b12892: CUDA quantized-KV decode fix with --kv-unified",
-      "why": "Vec flash-attn reads K/V via kv_rows; author bench q8_0 KV with 34k idle tokens 7.97 -> 3.02 ms/token (NVIDIA only). Tip b12894.",
+      "title": "llama.cpp #33427: CUDA only converts used q8_0 K/V with -kvu",
+      "why": "Follow-up to #32520; author +16% multi-slot on RTX 3060 Ti, covers head size 512 (b12902)",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/32520",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/33427",
           "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "T-Decision-1: Apache-2.0 local decision models (0.8B-27B, GGUF)",
-      "why": "Label-choice models with calibrated probabilities and a llama-server recipe.",
+      "title": "mlx-vlm v0.8.2: more Inkling 2 Mini variants + formatting fix",
+      "why": "Apple Silicon Inkling 2 support, Granite Docling MTP drafter, d1 batching perf",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://huggingface.co/blog/t-tech/t-decision-1",
-          "author": "t-tech"
+          "url": "https://github.com/Blaizzy/mlx-vlm/releases/tag/v0.8.2",
+          "author": "Blaizzy/mlx-vlm"
         }
       ]
     },
     {
-      "title": "Cursor is now Grok Build",
-      "why": "Rewritten Agents Window (open beta), TUI gets Cursor harness + third-party models; @Build tag from Dec 7.",
+      "title": "llama.cpp #33305: decision-model batch API refactor",
+      "why": "Pool span + attn scope APIs (LiquidAI d1); server API to follow (b12921)",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://grok.com/news/cursor-is-now-grok-build",
-          "author": "Grok"
-        },
-        {
-          "url": "https://x.com/build/status/2127470300136964424",
-          "author": "@build"
-        }
-      ]
-    },
-    {
-      "title": "llama.cpp master: Apertus v1.5 text support",
-      "why": "#32880 adds 8B/70B text, thinking and tool calling; lands in next tagged build after b12894.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/32880",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/33305",
           "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "SpaceX next: Falcon 9 NROL-132",
-      "why": "Vandenberg, window opens Thu Dec 3 2:16pm CT; CHORUS Fri 6:55am CT.",
+      "title": "NVIDIA + SpaceX Kyber Galaxy orbital AI box",
+      "why": "72 Rubin GPUs + 32 Vera CPUs, ~1/3 Kyber rack size, launching with SpaceX in 2027",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://www.spacex.com/launches/nrol132",
-          "author": "SpaceX"
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+          "author": "CNBC"
         }
       ]
     }
