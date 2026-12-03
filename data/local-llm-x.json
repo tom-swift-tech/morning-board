@@ -1,47 +1,55 @@
 {
-  "last_updated": "2026-12-02T11:34:24Z",
+  "last_updated": "2026-12-03T11:35:05Z",
   "topics": [
     {
-      "title": "llama.cpp #33427: CUDA only converts used q8_0 K/V with -kvu",
-      "why": "Follow-up to #32520; author +16% multi-slot on RTX 3060 Ti, covers head size 512 (b12902)",
+      "title": "llama.cpp b12942: CUDA short-conv fusion fix restores ~10% Inkling 2 Mini decode",
+      "why": "Regression since b12816 fixed in #33504; CITADEL on b12701 should jump straight to >=b12942",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/33427",
-          "author": "ggml-org/llama.cpp"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/33504",
+          "author": "am17an"
+        },
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12942",
+          "author": "ggml-org"
         }
       ]
     },
     {
-      "title": "mlx-vlm v0.8.2: more Inkling 2 Mini variants + formatting fix",
-      "why": "Apple Silicon Inkling 2 support, Granite Docling MTP drafter, d1 batching perf",
+      "title": "Qwen3.8 Flash Next q376 GGUF streams 50.7 GiB PLE table from SSD",
+      "why": "55 GiB body + SSD-streamed table via Strata; card targets 24GB GPU + 64-96GB RAM, fits Bastion",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/Blaizzy/mlx-vlm/releases/tag/v0.8.2",
-          "author": "Blaizzy/mlx-vlm"
+          "url": "https://huggingface.co/janghaneul/Qwen3.8-Flash-Next-3.76bpw-GGUF",
+          "author": "janghaneul"
         }
       ]
     },
     {
-      "title": "llama.cpp #33305: decision-model batch API refactor",
-      "why": "Pool span + attn scope APIs (LiquidAI d1); server API to follow (b12921)",
+      "title": "OpenAI models incl. Astra stay in Grok Build",
+      "why": "OpenAI-SpaceX deal reverses August cutoff; GPT-6 family available in Grok Build",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/33305",
-          "author": "ggml-org/llama.cpp"
+          "url": "https://x.com/build/status/2128274521883054094",
+          "author": "build"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2128275305320399293",
+          "author": "OpenAI"
         }
       ]
     },
     {
-      "title": "NVIDIA + SpaceX Kyber Galaxy orbital AI box",
-      "why": "72 Rubin GPUs + 32 Vera CPUs, ~1/3 Kyber rack size, launching with SpaceX in 2027",
+      "title": "Falcon 9 NROL-132 slips to Fri Dec 4",
+      "why": "Window 2:02-5:02pm CT from Vandenberg SLC-4E",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
-          "author": "CNBC"
+          "url": "https://www.spacex.com/launches/nrol132",
+          "author": "SpaceX"
         }
       ]
     }
