@@ -1,55 +1,55 @@
 {
-  "last_updated": "2026-12-03T11:35:05Z",
+  "last_updated": "2026-12-04T11:30:45Z",
   "topics": [
     {
-      "title": "llama.cpp b12942: CUDA short-conv fusion fix restores ~10% Inkling 2 Mini decode",
-      "why": "Regression since b12816 fixed in #33504; CITADEL on b12701 should jump straight to >=b12942",
+      "title": "Qwen4-35B-A3B lands with day-0 llama.cpp, Ollama and MLX support",
+      "why": "Apache-2.0 multimodal MoE (~3.8B active, 1M ctx); Q4_K_M GGUF ~21.9GB resident because the 14GB n-gram table stays on disk",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/33504",
-          "author": "am17an"
+          "url": "https://huggingface.co/blog/qwen4",
+          "author": "Hugging Face"
         },
         {
-          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12942",
+          "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
+          "author": "ggml-org"
+        },
+        {
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+          "author": "ollama"
+        }
+      ]
+    },
+    {
+      "title": "llama.cpp v1.1.1 + ggml v1.2.0 tagged",
+      "why": "Rollup release: Qwen4, decision-model pool-span API rename, server shell background tasks, SWA/KV fixes",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
           "author": "ggml-org"
         }
       ]
     },
     {
-      "title": "Qwen3.8 Flash Next q376 GGUF streams 50.7 GiB PLE table from SSD",
-      "why": "55 GiB body + SSD-streamed table via Strata; card targets 24GB GPU + 64-96GB RAM, fits Bastion",
+      "title": "Metal: bf16 K/V cache + flash-attn partial-chunk fix",
+      "why": "Apple Silicon can keep KV in bf16; merged, next build",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://huggingface.co/janghaneul/Qwen3.8-Flash-Next-3.76bpw-GGUF",
-          "author": "janghaneul"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/33608",
+          "author": "ggml-org"
         }
       ]
     },
     {
-      "title": "OpenAI models incl. Astra stay in Grok Build",
-      "why": "OpenAI-SpaceX deal reverses August cutoff; GPT-6 family available in Grok Build",
+      "title": "New Mexico sues Musk and xAI over Grok images",
+      "why": "State lawsuit over alleged sexualized images including minors",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://x.com/build/status/2128274521883054094",
-          "author": "build"
-        },
-        {
-          "url": "https://x.com/OpenAI/status/2128275305320399293",
-          "author": "OpenAI"
-        }
-      ]
-    },
-    {
-      "title": "Falcon 9 NROL-132 slips to Fri Dec 4",
-      "why": "Window 2:02-5:02pm CT from Vandenberg SLC-4E",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://www.spacex.com/launches/nrol132",
-          "author": "SpaceX"
+          "url": "https://www.nmsentinel.com/2026/12/03/new-mexico-sues-elon-musk-xai-over-groks-alleged-sexualized-images-of-children/",
+          "author": "New Mexico Sentinel"
         }
       ]
     }
