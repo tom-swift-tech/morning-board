@@ -1,55 +1,62 @@
 {
-  "last_updated": "2026-12-04T11:30:45Z",
+  "last_updated": "2026-12-05T12:34:04Z",
   "topics": [
     {
-      "title": "Qwen4-35B-A3B lands with day-0 llama.cpp, Ollama and MLX support",
-      "why": "Apache-2.0 multimodal MoE (~3.8B active, 1M ctx); Q4_K_M GGUF ~21.9GB resident because the 14GB n-gram table stays on disk",
+      "title": "llama.cpp b13005: Qwen4 MTP draft acceptance fix",
+      "why": "#33778 normalizes MTP hidden input over full width; Qwen4-35B-A3B Q4_K_M depth-3 code acceptance 66.8% -> 73.2%, no GGUF re-convert",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://huggingface.co/blog/qwen4",
-          "author": "Hugging Face"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/33778",
+          "author": "ggml-org/llama.cpp"
         },
         {
-          "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
-          "author": "ggml-org"
-        },
-        {
-          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
-          "author": "ollama"
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13005",
+          "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "llama.cpp v1.1.1 + ggml v1.2.0 tagged",
-      "why": "Rollup release: Qwen4, decision-model pool-span API rename, server shell background tasks, SWA/KV fixes",
+      "title": "llama.cpp b13004: cheaper Qwen4 MTP prefill",
+      "why": "#33702 folds eh_proj into one matmul; MTP prefill overhead ~+9.5% -> ~+7.3% (8k, Q8_0 head)",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
-          "author": "ggml-org"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/33702",
+          "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "Metal: bf16 K/V cache + flash-attn partial-chunk fix",
-      "why": "Apple Silicon can keep KV in bf16; merged, next build",
+      "title": "NROL-132 now Saturday 1:48pm CT",
+      "why": "Falcon 9 from Vandenberg, 3-hour window, backup Sunday",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/33608",
-          "author": "ggml-org"
+          "url": "https://www.spacex.com/launches/nrol132",
+          "author": "SpaceX"
         }
       ]
     },
     {
-      "title": "New Mexico sues Musk and xAI over Grok images",
-      "why": "State lawsuit over alleged sexualized images including minors",
+      "title": "xAI launches Grok for Builders",
+      "why": "Apply-only program for devs and OSS maintainers: Ultra plan, early model access, direct line to team",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://www.nmsentinel.com/2026/12/03/new-mexico-sues-elon-musk-xai-over-groks-alleged-sexualized-images-of-children/",
-          "author": "New Mexico Sentinel"
+          "url": "https://grok.com/builders",
+          "author": "xAI"
+        }
+      ]
+    },
+    {
+      "title": "CHORUS + ICEYE launched Friday",
+      "why": "Falcon 9 from the Cape Fri 6:55am CT, B1090 landed",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+          "author": "Space.com"
         }
       ]
     }
