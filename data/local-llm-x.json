@@ -1,62 +1,40 @@
 {
-  "last_updated": "2026-12-05T12:34:04Z",
+  "last_updated": "2026-12-06T12:37:51Z",
   "topics": [
     {
-      "title": "llama.cpp b13005: Qwen4 MTP draft acceptance fix",
-      "why": "#33778 normalizes MTP hidden input over full width; Qwen4-35B-A3B Q4_K_M depth-3 code acceptance 66.8% -> 73.2%, no GGUF re-convert",
+      "title": "llama.cpp b13024: pipelined direct-I/O MoE expert paging",
+      "why": "O_DIRECT expert reads overlap disk and GPU upload; auto-on when experts exceed 1.2x RAM. DeepseekV4-Flash prompt 151.7s→9.5s, decode 0.89→4.5 t/s on DGX Spark (PR numbers).",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/33778",
-          "author": "ggml-org/llama.cpp"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/33698",
+          "author": "am17an"
         },
         {
-          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13005",
-          "author": "ggml-org/llama.cpp"
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13024",
+          "author": "ggml-org"
         }
       ]
     },
     {
-      "title": "llama.cpp b13004: cheaper Qwen4 MTP prefill",
-      "why": "#33702 folds eh_proj into one matmul; MTP prefill overhead ~+9.5% -> ~+7.3% (8k, Q8_0 head)",
+      "title": "Ollama v0.40.22-rc0 (pre-release)",
+      "why": "Qwen4 reasoning-effort levels, faster Inkling 2 Mini on Metal, MLX runner keeps inactive conversation caches.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/33702",
-          "author": "ggml-org/llama.cpp"
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+          "author": "ollama"
         }
       ]
     },
     {
-      "title": "NROL-132 now Saturday 1:48pm CT",
-      "why": "Falcon 9 from Vandenberg, 3-hour window, backup Sunday",
+      "title": "NROL-132 launched from Vandenberg",
+      "why": "Falcon 9 Sat Dec 5 3:00pm CT; B1088 21st flight, landed on OCISLY.",
       "engagement": 0,
       "posts": [
         {
           "url": "https://www.spacex.com/launches/nrol132",
           "author": "SpaceX"
-        }
-      ]
-    },
-    {
-      "title": "xAI launches Grok for Builders",
-      "why": "Apply-only program for devs and OSS maintainers: Ultra plan, early model access, direct line to team",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://grok.com/builders",
-          "author": "xAI"
-        }
-      ]
-    },
-    {
-      "title": "CHORUS + ICEYE launched Friday",
-      "why": "Falcon 9 from the Cape Fri 6:55am CT, B1090 landed",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
-          "author": "Space.com"
         }
       ]
     }
