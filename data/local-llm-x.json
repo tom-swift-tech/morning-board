@@ -1,42 +1,38 @@
 {
-  "last_updated": "2026-12-06T12:37:51Z",
-  "topics": [
+ "last_updated": "2026-12-07T11:34:41Z",
+ "topics": [
+  {
+   "title": "llama.cpp #33612: pinned mmap'd MoE experts on Windows CUDA",
+   "why": "With MoE cache + -lm auto, host experts are page-locked in place for faster DMA; Windows CUDA only for now. Author reports +40% decode on RTX 5090. In b13043.",
+   "engagement": 0,
+   "posts": [
     {
-      "title": "llama.cpp b13024: pipelined direct-I/O MoE expert paging",
-      "why": "O_DIRECT expert reads overlap disk and GPU upload; auto-on when experts exceed 1.2x RAM. DeepseekV4-Flash prompt 151.7s→9.5s, decode 0.89→4.5 t/s on DGX Spark (PR numbers).",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/33698",
-          "author": "am17an"
-        },
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13024",
-          "author": "ggml-org"
-        }
-      ]
-    },
-    {
-      "title": "Ollama v0.40.22-rc0 (pre-release)",
-      "why": "Qwen4 reasoning-effort levels, faster Inkling 2 Mini on Metal, MLX runner keeps inactive conversation caches.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
-          "author": "ollama"
-        }
-      ]
-    },
-    {
-      "title": "NROL-132 launched from Vandenberg",
-      "why": "Falcon 9 Sat Dec 5 3:00pm CT; B1088 21st flight, landed on OCISLY.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://www.spacex.com/launches/nrol132",
-          "author": "SpaceX"
-        }
-      ]
+     "url": "https://github.com/ggml-org/llama.cpp/pull/33612",
+     "author": "ggml-org/llama.cpp"
     }
-  ]
+   ]
+  },
+  {
+   "title": "llama.cpp #33707: Qwen4 CUDA fusion fix",
+   "why": "Removes 160 unfused kernel launches per token on Qwen4-35B-A3B (CUDA/HIP). In b13043.",
+   "engagement": 0,
+   "posts": [
+    {
+     "url": "https://github.com/ggml-org/llama.cpp/pull/33707",
+     "author": "ggml-org/llama.cpp"
+    }
+   ]
+  },
+  {
+   "title": "Falcon 9 OneWeb 21 from Vandenberg",
+   "why": "Mon Dec 7, NET 9:50am CT.",
+   "engagement": 0,
+   "posts": [
+    {
+     "url": "https://spacenexus.us/launches/spacex/2026-12",
+     "author": "Launch Library 2"
+    }
+   ]
+  }
+ ]
 }
