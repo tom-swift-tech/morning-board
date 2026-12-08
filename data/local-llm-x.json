@@ -1,36 +1,47 @@
 {
- "last_updated": "2026-12-07T11:34:41Z",
+ "last_updated": "2026-12-08T11:33:42Z",
  "topics": [
   {
-   "title": "llama.cpp #33612: pinned mmap'd MoE experts on Windows CUDA",
-   "why": "With MoE cache + -lm auto, host experts are page-locked in place for faster DMA; Windows CUDA only for now. Author reports +40% decode on RTX 5090. In b13043.",
+   "title": "llama.cpp #33682: CUDA sparse FA decode with q8_0 KV cache",
+   "why": "Qwen4-35B-A3B at 128k: 68→122 t/s on RTX 5090 Laptop, 108→137 t/s on RTX PRO 6000 (PR numbers); q8_0 ≈98% of f16 at half the KV memory. On master after b13071.",
    "engagement": 0,
    "posts": [
     {
-     "url": "https://github.com/ggml-org/llama.cpp/pull/33612",
+     "url": "https://github.com/ggml-org/llama.cpp/pull/33682",
      "author": "ggml-org/llama.cpp"
     }
    ]
   },
   {
-   "title": "llama.cpp #33707: Qwen4 CUDA fusion fix",
-   "why": "Removes 160 unfused kernel launches per token on Qwen4-35B-A3B (CUDA/HIP). In b13043.",
+   "title": "llama.cpp #33868: CUDA GDN fusions for Qwen4",
+   "why": "Qwen4-35B-A3B tg128 +3.3% on RTX PRO 6000; kernels/token 2311→2101.",
    "engagement": 0,
    "posts": [
     {
-     "url": "https://github.com/ggml-org/llama.cpp/pull/33707",
+     "url": "https://github.com/ggml-org/llama.cpp/pull/33868",
      "author": "ggml-org/llama.cpp"
     }
    ]
   },
   {
-   "title": "Falcon 9 OneWeb 21 from Vandenberg",
-   "why": "Mon Dec 7, NET 9:50am CT.",
+   "title": "ISTA-DASLab Qwen4-35B-A3B GSQ-RCO GGUF",
+   "why": "IQ3_XXS: 14 GB of weights on GPU, 41 GB lookup table mmap'd from SSD.",
+   "engagement": 898,
+   "posts": [
+    {
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "author": "ISTA-DASLab"
+    }
+   ]
+  },
+  {
+   "title": "First Super Heavy ships to KSC",
+   "why": "Booster leaving Brownsville on YTML barge; first Florida Starship launch targeted January.",
    "engagement": 0,
    "posts": [
     {
-     "url": "https://spacenexus.us/launches/spacex/2026-12",
-     "author": "Launch Library 2"
+     "url": "https://www.spacex.com/updates/starship-to-florida",
+     "author": "SpaceX"
     }
    ]
   }
