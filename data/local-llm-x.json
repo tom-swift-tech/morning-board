@@ -1,64 +1,53 @@
 {
-  "last_updated": "2026-12-10T11:38:59Z",
-  "topics": [
+ "last_updated": "2026-12-11T11:32:43Z",
+ "topics": [
+  {
+   "title": "llama.cpp #34226: MoE cache direct I/O now on macOS (b13159)",
+   "why": "Low-RAM Macs stream MoE experts via F_NOCACHE instead of slow mmap; author saw Qwen3.6-35B-A3B go ~2 → 9.6 t/s (M2 Pro), 14.6 t/s (M4 Max).",
+   "engagement": 0,
+   "posts": [
     {
-      "title": "llama.cpp b13141: Inkling 2 Mini CUDA decode up ~7-9% (#34098)",
-      "why": "All 96 loop controllers fuse again; author: RTX 5090 decode +9.2% empty ctx, +6.9% at 120k.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/34098",
-          "author": "ggml-org/llama.cpp"
-        },
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13141",
-          "author": "ggml-org/llama.cpp"
-        }
-      ]
-    },
-    {
-      "title": "llama.cpp #34164: Qwen4 PLE conv goes direct",
-      "why": "Prefill-side: PLE conv on RTX 5090 254us -> 28us per ubatch (CUDA). On master, not yet tagged.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/34164",
-          "author": "ggml-org/llama.cpp"
-        }
-      ]
-    },
-    {
-      "title": "llama.cpp #33963: MoE cache lookup moves into the GPU graph",
-      "why": "For ubatches up to 8 tokens, CUDA picks and uploads cached experts without a host round trip per MoE layer.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/33963",
-          "author": "ggml-org/llama.cpp"
-        }
-      ]
-    },
-    {
-      "title": "SpaceX Arizona AI supercomputer campus approved",
-      "why": "Cochise County approved the ~$50B campus (dry cooling, no new wells), per SpaceX via Reuters.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://www.investing.com/news/stock-market-news/spacex-says-arizona-county-approves-supercomputer-campus-5078313",
-          "author": "Reuters"
-        }
-      ]
-    },
-    {
-      "title": "Falcon 9 NROL-53 from Vandenberg today",
-      "why": "Window opens 8:00am CT; B1097 15th flight, landing at LZ-4.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://www.spacex.com/launches/nrol53",
-          "author": "SpaceX"
-        }
-      ]
+     "url": "https://github.com/ggml-org/llama.cpp/pull/34226",
+     "author": "ggml-org/llama.cpp"
     }
-  ]
+   ]
+  },
+  {
+   "title": "llama-server service mode over a .sock (#31489, b13159)",
+   "why": "Run llama-server as a daemon with an ACL-secured control socket; follow-ups add --models-max/memory-margin and /models/unload?wait=1. Windows untested.",
+   "engagement": 0,
+   "posts": [
+    {
+     "url": "https://github.com/ggml-org/llama.cpp/pull/31489",
+     "author": "ggml-org/llama.cpp"
+    },
+    {
+     "url": "https://github.com/ggml-org/llama.cpp/pull/34351",
+     "author": "ggml-org/llama.cpp"
+    }
+   ]
+  },
+  {
+   "title": "SpaceX Cleared: live launch data for airlines",
+   "why": "Free service giving airlines launch windows, hazard areas and live telemetry up to 10 days out.",
+   "engagement": 0,
+   "posts": [
+    {
+     "url": "https://www.spacex.com/updates/sharing-the-sky",
+     "author": "SpaceX"
+    }
+   ]
+  },
+  {
+   "title": "Falcon 9 NROL-53 retry today",
+   "why": "Scrubbed Thursday; window opens 8:00am CT Fri Dec 11 from Vandenberg, B1097 15th flight.",
+   "engagement": 0,
+   "posts": [
+    {
+     "url": "https://www.spacex.com/launches/nrol53",
+     "author": "SpaceX"
+    }
+   ]
+  }
+ ]
 }
