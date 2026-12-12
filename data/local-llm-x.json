@@ -1,53 +1,49 @@
 {
- "last_updated": "2026-12-11T11:32:43Z",
- "topics": [
-  {
-   "title": "llama.cpp #34226: MoE cache direct I/O now on macOS (b13159)",
-   "why": "Low-RAM Macs stream MoE experts via F_NOCACHE instead of slow mmap; author saw Qwen3.6-35B-A3B go ~2 → 9.6 t/s (M2 Pro), 14.6 t/s (M4 Max).",
-   "engagement": 0,
-   "posts": [
+  "last_updated": "2026-12-12T12:36:41Z",
+  "topics": [
     {
-     "url": "https://github.com/ggml-org/llama.cpp/pull/34226",
-     "author": "ggml-org/llama.cpp"
-    }
-   ]
-  },
-  {
-   "title": "llama-server service mode over a .sock (#31489, b13159)",
-   "why": "Run llama-server as a daemon with an ACL-secured control socket; follow-ups add --models-max/memory-margin and /models/unload?wait=1. Windows untested.",
-   "engagement": 0,
-   "posts": [
-    {
-     "url": "https://github.com/ggml-org/llama.cpp/pull/31489",
-     "author": "ggml-org/llama.cpp"
+      "title": "llama.cpp #34348: CUDA F32 MoE router matmuls go to MMVF at 4-8 columns",
+      "why": "Speeds small-batch MoE routing (spec-decode verify, a few parallel seqs) on NVIDIA; author measured 8.1us -> 3.3us per router op on RTX 5090. On master, untagged.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/34348",
+          "author": "ggml-org/llama.cpp"
+        }
+      ]
     },
     {
-     "url": "https://github.com/ggml-org/llama.cpp/pull/34351",
-     "author": "ggml-org/llama.cpp"
-    }
-   ]
-  },
-  {
-   "title": "SpaceX Cleared: live launch data for airlines",
-   "why": "Free service giving airlines launch windows, hazard areas and live telemetry up to 10 days out.",
-   "engagement": 0,
-   "posts": [
+      "title": "llama.cpp #33620: Nemotron 3.5 Decision 8B support with /v1/systemone",
+      "why": "Local choice/noul/score decision model in llama-server; weights not public yet (NVIDIA said mid-December).",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/33620",
+          "author": "ggml-org/llama.cpp"
+        }
+      ]
+    },
     {
-     "url": "https://www.spacex.com/updates/sharing-the-sky",
-     "author": "SpaceX"
-    }
-   ]
-  },
-  {
-   "title": "Falcon 9 NROL-53 retry today",
-   "why": "Scrubbed Thursday; window opens 8:00am CT Fri Dec 11 from Vandenberg, B1097 15th flight.",
-   "engagement": 0,
-   "posts": [
+      "title": "Starship Flight 16: Booster 23 static fire done, NET Dec 20",
+      "why": "Both vehicles through static fires; target slid from Dec 16 per FAA notices. No SpaceX date yet.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://thespaceroad.com/articles/is-starship-flight-16-ready/",
+          "author": "The Space Road"
+        }
+      ]
+    },
     {
-     "url": "https://www.spacex.com/launches/nrol53",
-     "author": "SpaceX"
+      "title": "Falcon 9 NROL-53 launched from Vandenberg",
+      "why": "Fri Dec 11 8:00am CT, B1097 15th flight, landed LZ-4.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://www.spacex.com/launches/nrol53",
+          "author": "SpaceX"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
