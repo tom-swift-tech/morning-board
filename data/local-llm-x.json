@@ -1,47 +1,40 @@
 {
-  "last_updated": "2026-12-12T12:36:41Z",
+  "last_updated": "2026-12-13T12:33:12Z",
   "topics": [
     {
-      "title": "llama.cpp #34348: CUDA F32 MoE router matmuls go to MMVF at 4-8 columns",
-      "why": "Speeds small-batch MoE routing (spec-decode verify, a few parallel seqs) on NVIDIA; author measured 8.1us -> 3.3us per router op on RTX 5090. On master, untagged.",
+      "title": "llama.cpp #31638: llama-server /v1/responses tool-call fix",
+      "why": "Emits function_call_arguments.done and marks token/context-limited replies incomplete; matters for Codex-style harnesses on local llama-server. On master, untagged.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/34348",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/31638",
           "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "llama.cpp #33620: Nemotron 3.5 Decision 8B support with /v1/systemone",
-      "why": "Local choice/noul/score decision model in llama-server; weights not public yet (NVIDIA said mid-December).",
+      "title": "Aleph Alpha Bienenelfe-Mini: 11.9B/0.65B-active MoE with official GGUFs",
+      "why": "Apache-2.0 English-German reasoning MoE, single-GPU; official IQ3_XXS–Q6_K GGUFs on Hugging Face.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/33620",
-          "author": "ggml-org/llama.cpp"
+          "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini",
+          "author": "Aleph Alpha"
+        },
+        {
+          "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-GGUF",
+          "author": "Aleph-Alpha"
         }
       ]
     },
     {
-      "title": "Starship Flight 16: Booster 23 static fire done, NET Dec 20",
-      "why": "Both vehicles through static fires; target slid from Dec 16 per FAA notices. No SpaceX date yet.",
+      "title": "Starship Booster 24 arrives in Florida",
+      "why": "First Super Heavy for a Florida launch reached Port Canaveral Dec 12; engines not yet installed, no launch date.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://thespaceroad.com/articles/is-starship-flight-16-ready/",
-          "author": "The Space Road"
-        }
-      ]
-    },
-    {
-      "title": "Falcon 9 NROL-53 launched from Vandenberg",
-      "why": "Fri Dec 11 8:00am CT, B1097 15th flight, landed LZ-4.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://www.spacex.com/launches/nrol53",
-          "author": "SpaceX"
+          "url": "https://teslanorth.com/2026/12/12/spacex-starship-booster-arrives-florida/",
+          "author": "TeslaNorth"
         }
       ]
     }
