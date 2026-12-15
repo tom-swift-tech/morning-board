@@ -1,58 +1,33 @@
 {
-  "last_updated": "2026-12-14T11:37:53Z",
+  "last_updated": "2026-12-15T11:32:56Z",
   "topics": [
     {
-      "title": "llama.cpp #34581: CUDA fast path for single-expert MoE",
-      "why": "Top-1 MoE prefill: Granite-Switch 4.1 8B 4062→4782 t/s on RTX 5070 Ti, identical logits. On master, untagged (latest b13171).",
+      "title": "llama.cpp tags catch up: b13263–b13327 ship the weekend CUDA fixes",
+      "why": "First tagged builds since b13171; include #34122 fused RMS-norm q8_1 (fewer CUDA decode launches), #34581 single-expert MoE fast path, #34597 FA shared-mask fix.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/34581",
-          "author": "wooseok-shin"
-        }
-      ]
-    },
-    {
-      "title": "llama.cpp #34122: fused RMS norm writes q8_1 for CUDA matmuls",
-      "why": "Drops separate quantize launches on CUDA decode/small batches for quantized models. On master, untagged.",
-      "engagement": 0,
-      "posts": [
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13327",
+          "author": "ggml-org"
+        },
         {
           "url": "https://github.com/ggml-org/llama.cpp/pull/34122",
-          "author": "am17an"
+          "author": "ggml-org"
         }
       ]
     },
     {
-      "title": "llama.cpp #34597: CUDA flash-attn shared-mask fix",
-      "why": "Fixes wrong results / illegal memory access with masks shared across sequences on CUDA.",
+      "title": "Starship Flight 16 set for Dec 20, 3:00pm CT — double catch attempt",
+      "why": "24 Starlink V3 sats; first try to catch both Super Heavy and Ship; booster MECO ~1s earlier for boostback margin. Pending FAA; backups Dec 21–22.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/34597",
-          "author": "ServeurpersoCom"
-        }
-      ]
-    },
-    {
-      "title": "Starship Booster 24 reaches KSC Gigabay",
-      "why": "Pre-launch testing for first Florida Starship launch, early 2027.",
-      "engagement": 0,
-      "posts": [
+          "url": "https://www.spacex.com/launches/starship-flight-16",
+          "author": "SpaceX"
+        },
         {
-          "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-          "author": "Spaceflight Now"
-        }
-      ]
-    },
-    {
-      "title": "Falcon 9 launches USSF-321 from Vandenberg",
-      "why": "Classified Space Force mission Dec 13, 8:10pm CT; booster landed on droneship.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
-          "author": "Space.com"
+          "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+          "author": "Ars Technica"
         }
       ]
     }
