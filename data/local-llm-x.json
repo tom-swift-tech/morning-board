@@ -1,33 +1,29 @@
 {
-  "last_updated": "2026-12-15T11:32:56Z",
+  "last_updated": "2026-12-16T11:31:06Z",
   "topics": [
     {
-      "title": "llama.cpp tags catch up: b13263–b13327 ship the weekend CUDA fixes",
-      "why": "First tagged builds since b13171; include #34122 fused RMS-norm q8_1 (fewer CUDA decode launches), #34581 single-expert MoE fast path, #34597 FA shared-mask fix.",
+      "title": "llama.cpp v1.2.0 released, with Blackwell MoE tile tuning",
+      "why": "#34769 widens MoE MMQ tiles on Blackwell (RTX 50): Qwen4-35B-A3B Q4_K_M prefill up to ~8% faster in author's RTX PRO 6000 bench, decode unchanged. Also MoE cache reuses prefill scratch VRAM during decode, llama-server service mode.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13327",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
           "author": "ggml-org"
         },
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/34122",
-          "author": "ggml-org"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/34769",
+          "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "Starship Flight 16 set for Dec 20, 3:00pm CT — double catch attempt",
-      "why": "24 Starlink V3 sats; first try to catch both Super Heavy and Ship; booster MECO ~1s earlier for boostback margin. Pending FAA; backups Dec 21–22.",
+      "title": "TNG ships Inkling 2 Mini as a 17.6 GB NVFP4 GGUF",
+      "why": "Apache-2.0 Inkling 2 Mini repackaged for llama.cpp keeping NVFP4 experts; TNG measured 125 tok/s on an RTX 5090.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://www.spacex.com/launches/starship-flight-16",
-          "author": "SpaceX"
-        },
-        {
-          "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-          "author": "Ars Technica"
+          "url": "https://www.tngtech.com/en/about-us/news/new-model-inkling-2-mini-locally-on-a-single-gpu/",
+          "author": "TNG Technology Consulting"
         }
       ]
     }
