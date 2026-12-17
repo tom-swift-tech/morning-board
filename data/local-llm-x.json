@@ -1,29 +1,40 @@
 {
-  "last_updated": "2026-12-16T11:31:06Z",
+  "last_updated": "2026-12-17T11:30:31Z",
   "topics": [
     {
-      "title": "llama.cpp v1.2.0 released, with Blackwell MoE tile tuning",
-      "why": "#34769 widens MoE MMQ tiles on Blackwell (RTX 50): Qwen4-35B-A3B Q4_K_M prefill up to ~8% faster in author's RTX PRO 6000 bench, decode unchanged. Also MoE cache reuses prefill scratch VRAM during decode, llama-server service mode.",
+      "title": "llama.cpp #34973: MoE-cache fix for offloaded experts (b13412)",
+      "why": "With experts offloaded to RAM, the host-lookup MoE cache blocked CUDA gate/up fusion and output drifted (98.1% same top token on Qwen4-35B Q8). Now matches GPU-resident.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
-          "author": "ggml-org"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/34973",
+          "author": "ggml-org/llama.cpp"
         },
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/34769",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13412",
           "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "TNG ships Inkling 2 Mini as a 17.6 GB NVFP4 GGUF",
-      "why": "Apache-2.0 Inkling 2 Mini repackaged for llama.cpp keeping NVFP4 experts; TNG measured 125 tok/s on an RTX 5090.",
+      "title": "llama.cpp #33794: smarter --target-bpw quant allocation (untagged)",
+      "why": "Measures per-tensor KL sensitivity instead of estimating it; author claims 20-50% better quality at the same size.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://www.tngtech.com/en/about-us/news/new-model-inkling-2-mini-locally-on-a-single-gpu/",
-          "author": "TNG Technology Consulting"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/33794",
+          "author": "ggml-org/llama.cpp"
+        }
+      ]
+    },
+    {
+      "title": "Grok Build: Windows cloud agents (beta), HTTP secrets, Project API",
+      "why": "Cloud agents can now run on Windows VMs; HTTP secrets keep credentials out of agent VMs.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://grok.com/news/grok-build-enterprise-updates",
+          "author": "Grok"
         }
       ]
     }
