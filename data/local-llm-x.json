@@ -1,40 +1,89 @@
 {
-  "last_updated": "2026-12-17T11:30:31Z",
+  "last_updated": "2026-12-18T11:34:53.167Z",
   "topics": [
     {
-      "title": "llama.cpp #34973: MoE-cache fix for offloaded experts (b13412)",
-      "why": "With experts offloaded to RAM, the host-lookup MoE cache blocked CUDA gate/up fusion and output drifted (98.1% same top token on Qwen4-35B Q8). Now matches GPU-resident.",
-      "engagement": 0,
+      "title": "Unsloth Qwen4-35B local fine-tuning (8 GB VRAM)",
+      "why": "LoRA fine-tune Qwen4-35B-A3B locally on as little as 8 GB VRAM (3x faster, 80% less VRAM) — directly fits overnight Unsloth runs on Bastion's 5090.",
+      "engagement": 1892,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/34973",
+          "url": "https://unsloth.ai/docs/models/qwen4/train",
+          "author": "Unsloth"
+        },
+        {
+          "url": "https://x.com/UnslothAI/status/2133539182903754816",
+          "author": "@UnslothAI"
+        }
+      ]
+    },
+    {
+      "title": "Mistral 5 (NemoChonk Nano 95B-A7B & Flash 422B-A24B) + day-one llama.cpp & LM Studio",
+      "why": "Open-weight sparse MoEs (1M context, multimodal, MXFP4, modified-MIT) with day-one llama.cpp (#35028, #35052 built-in MTP) and LM Studio (~55 GB for Nano).",
+      "engagement": 486,
+      "posts": [
+        {
+          "url": "https://mistral.ai/news/mistral-5/",
+          "author": "Mistral AI"
+        },
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35028",
           "author": "ggml-org/llama.cpp"
         },
         {
-          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13412",
+          "url": "https://x.com/lmstudio/status/2133762511568560293",
+          "author": "@lmstudio"
+        }
+      ]
+    },
+    {
+      "title": "Ollama v0.40.24: MolmoWeb2, Clef 2 on Windows/Linux, ollama launch pi",
+      "why": "Adds Ai2 MolmoWeb2 (2B/4B/9B/27B open visual browser agents), brings Clef 2 to Windows/Linux, and adds one-command Pi setup.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+          "author": "ollama/ollama"
+        }
+      ]
+    },
+    {
+      "title": "llama.cpp server: shared-prefix KV across slots (#32358) & llama serve service mode (#34350)",
+      "why": "Concurrent slots now share long system-prompt KV cells even while the first slot is busy, and llama serve defaults to multi-model service mode on port 9931.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/32358",
+          "author": "ggml-org/llama.cpp"
+        },
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/34350",
           "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "llama.cpp #33794: smarter --target-bpw quant allocation (untagged)",
-      "why": "Measures per-tensor KL sensitivity instead of estimating it; author claims 20-50% better quality at the same size.",
-      "engagement": 0,
+      "title": "SpaceX Super Heavy Booster 24 on Florida LC-39A",
+      "why": "First Starship booster on the Kennedy Space Center LC-39A mount; initial checkouts done, first propellant load targeted today (Fri Dec 18).",
+      "engagement": 10246,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/33794",
-          "author": "ggml-org/llama.cpp"
+          "url": "https://x.com/SpaceX/status/2133734313174729170",
+          "author": "@SpaceX"
+        },
+        {
+          "url": "https://x.com/SpaceX/status/2133620207138586924",
+          "author": "@SpaceX"
         }
       ]
     },
     {
-      "title": "Grok Build: Windows cloud agents (beta), HTTP secrets, Project API",
-      "why": "Cloud agents can now run on Windows VMs; HTTP secrets keep credentials out of agent VMs.",
-      "engagement": 0,
+      "title": "xAI Grok roadmap: 4.8 next week, 4.9 looped in 3-4 wks, 3.6T starts Dec 24",
+      "why": "Elon Musk says Grok 1.7T (4.8) ships next week ('major improvement over 4.7, not yet leading'), 1.8T looped (4.9) in 3-4 weeks, and 3.6T looped starts training Christmas Eve.",
+      "engagement": 28697,
       "posts": [
         {
-          "url": "https://grok.com/news/grok-build-enterprise-updates",
-          "author": "Grok"
+          "url": "https://x.com/elonmusk/status/2133743338071212488",
+          "author": "@elonmusk"
         }
       ]
     }
