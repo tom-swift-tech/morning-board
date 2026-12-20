@@ -1,71 +1,59 @@
 {
-  "last_updated": "2026-12-19T12:40:19.420Z",
+  "last_updated": "2026-12-20T12:33:42.260Z",
   "topics": [
     {
-      "title": "Meta Muse Glimmer 1.5 (30B dense, Apache 2.0, 1M context)",
-      "why": "Multimodal (text/image/video) local agentic coding model; Unsloth UD-Q4_K_XL fits ~18 GB VRAM (170 tok/s on RTX 5090 per Unsloth), live day-one in llama.cpp, LM Studio, and Ollama v0.40.25-rc0.",
-      "engagement": 2170,
-      "posts": [
-        {
-          "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
-          "author": "Meta AI"
-        },
-        {
-          "url": "https://unsloth.ai/docs/models/muse-glimmer",
-          "author": "Unsloth"
-        },
-        {
-          "url": "https://x.com/UnslothAI/status/2134060308536914140",
-          "author": "@UnslothAI"
-        },
-        {
-          "url": "https://x.com/lmstudio/status/2134108521834959060",
-          "author": "@lmstudio"
-        }
-      ]
-    },
-    {
-      "title": "llama.cpp b13508: CUDA few-row MMQ for MXFP4 (#34768) & -fa auto KV fix (#26460)",
-      "why": "Speeds up small-batch decode and MoE routing for MXFP4 models (like Mistral 5 Nano) on Ampere–Blackwell GPUs, and fixes a V-cache transpose penalty when -fa auto resolves to disabled.",
+      "title": "chonk.cpp: MoE expert caching for llama.cpp when models exceed VRAM",
+      "why": "Third-party CUDA extensions (v1.2.1) that cache hot MoE experts in VRAM and overlap PCIe fills. Author reports NemoChonk-Nano-95B (49.7 GiB) decoding at 122 tok/s on an RTX 5090 32 GB for diverse 4K prompts, and ~2.3x stock llama.cpp decode on an RTX 3090 (author numbers).",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/34768",
+          "url": "https://github.com/V3sr/chonk.cpp",
+          "author": "V3sr/chonk.cpp"
+        }
+      ]
+    },
+    {
+      "title": "llama.cpp CUDA prefill speedups for Q2_K (#35103) and Q3_K (#35144)",
+      "why": "Both convert K-quants to Q8_0 on load so MMQ uses faster tensor-core paths. Author's RTX 5090 pp2048 at ub 512: Q2_K +65%, Q3_K +22%. Only helps Q2_K/Q3_K quants.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35103",
           "author": "ggml-org/llama.cpp"
         },
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/26460",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35144",
           "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "SpaceX dual-coast Starship milestone: Flight 16 on Pad 2, Booster 24 tanked at 39A",
-      "why": "Booster 23 is back on Starbase Pad 2 ahead of Flight 16 tomorrow (Sun Dec 20, 3:00–4:15pm CT window), while Booster 24 completed its first propellant tanking test at Florida LC-39A.",
-      "engagement": 9184,
+      "title": "NVIDIA Nemotron-Labs Cascade-3-30B-A3B",
+      "why": "30B MoE / 3B active agentic-coding model (OpenMDW 1.1). Community GGUFs: Q4_K_M 22.83 GiB, mixed 17.6 GiB; runs on recent llama.cpp nemotron_h_moe.",
+      "engagement": 0,
       "posts": [
         {
-          "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-          "author": "NASASpaceFlight"
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "author": "NVIDIA"
         },
         {
-          "url": "https://x.com/SpaceX/status/2133995501670592889",
-          "author": "@SpaceX"
+          "url": "https://huggingface.co/Jpluethe/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+          "author": "Jpluethe"
         }
       ]
     },
     {
-      "title": "Starlink BEAD no-subsidy agreement & 1 Gbps Aviation Performance Kit",
-      "why": "SpaceX agreed to serve BEAD-eligible US households without taxpayer subsidies; Starlink also launched its 1 Gbps business-jet kit and began first Mini 2 deliveries.",
-      "engagement": 9155,
+      "title": "Starship Flight 16: Sunday still on SpaceX's page, Musk flags weather",
+      "why": "SpaceX still lists launch as soon as Sun Dec 20, 3:00-4:15pm CT. Musk said Saturday it was preparing for Monday, then that there is some chance it flies Sunday if weather trends positive. NWS: 30% rain chance and 90% cloud cover Sunday afternoon.",
+      "engagement": 0,
       "posts": [
         {
-          "url": "https://x.com/SpaceX/status/2134077146549158116",
-          "author": "@SpaceX"
+          "url": "https://www.spacex.com/launches/starship-flight-16",
+          "author": "SpaceX"
         },
         {
-          "url": "https://x.com/Starlink/status/2134092756008173941",
-          "author": "@Starlink"
+          "url": "https://x.com/elonmusk/status/2134429297074925976",
+          "author": "@elonmusk"
         }
       ]
     }
