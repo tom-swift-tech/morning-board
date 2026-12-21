@@ -1,50 +1,20 @@
 {
-  "last_updated": "2026-12-20T12:33:42.260Z",
+  "last_updated": "2026-12-21T11:31:43.073Z",
   "topics": [
     {
-      "title": "chonk.cpp: MoE expert caching for llama.cpp when models exceed VRAM",
-      "why": "Third-party CUDA extensions (v1.2.1) that cache hot MoE experts in VRAM and overlap PCIe fills. Author reports NemoChonk-Nano-95B (49.7 GiB) decoding at 122 tok/s on an RTX 5090 32 GB for diverse 4K prompts, and ~2.3x stock llama.cpp decode on an RTX 3090 (author numbers).",
+      "title": "llama.cpp MoE cache warmup at model load (#35301, b13563)",
+      "why": "Merged Mon Dec 21 1:47am CT. Populates the MoE expert cache during load, on by default (LLAMA_MOE_CACHE_WARMUP=0 disables), so the first request does not prompt-process with an empty cache. Author logs on Strix Halo 128GiB, DeepSeek V4 Flash UD-Q4_K_XL with --cpu-moe: ~10k-token prompt processing 229 s to 115 s, plus 26 s warmup at load.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/V3sr/chonk.cpp",
-          "author": "V3sr/chonk.cpp"
-        }
-      ]
-    },
-    {
-      "title": "llama.cpp CUDA prefill speedups for Q2_K (#35103) and Q3_K (#35144)",
-      "why": "Both convert K-quants to Q8_0 on load so MMQ uses faster tensor-core paths. Author's RTX 5090 pp2048 at ub 512: Q2_K +65%, Q3_K +22%. Only helps Q2_K/Q3_K quants.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/35103",
-          "author": "ggml-org/llama.cpp"
-        },
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/35144",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35301",
           "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "NVIDIA Nemotron-Labs Cascade-3-30B-A3B",
-      "why": "30B MoE / 3B active agentic-coding model (OpenMDW 1.1). Community GGUFs: Q4_K_M 22.83 GiB, mixed 17.6 GiB; runs on recent llama.cpp nemotron_h_moe.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-          "author": "NVIDIA"
-        },
-        {
-          "url": "https://huggingface.co/Jpluethe/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
-          "author": "Jpluethe"
-        }
-      ]
-    },
-    {
-      "title": "Starship Flight 16: Sunday still on SpaceX's page, Musk flags weather",
-      "why": "SpaceX still lists launch as soon as Sun Dec 20, 3:00-4:15pm CT. Musk said Saturday it was preparing for Monday, then that there is some chance it flies Sunday if weather trends positive. NWS: 30% rain chance and 90% cloud cover Sunday afternoon.",
+      "title": "Starship Flight 16 retargeted to Monday Dec 21, 3:00pm CT",
+      "why": "Sunday's attempt scrubbed about 21 minutes before liftoff after a significant leak in the ground-side propellant loading system. SpaceX lists Monday Dec 21, window 3:00-4:15pm CT. Tuesday Dec 22 is the last 2026 attempt before a stand-down until Jan 4, 2027.",
       "engagement": 0,
       "posts": [
         {
@@ -52,8 +22,34 @@
           "author": "SpaceX"
         },
         {
-          "url": "https://x.com/elonmusk/status/2134429297074925976",
-          "author": "@elonmusk"
+          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+          "author": "Spaceflight Now"
+        }
+      ]
+    },
+    {
+      "title": "llama.cpp CUDA prefill path for IQ2_XS (#35243) and IQ2_S (#35307)",
+      "why": "Re-quantizes IQ2_XS and IQ2_S weights to Q8_0 on load so MMQ can use faster tensor-core dots, same idea as Sunday's Q2_K/Q3_K change. Author says it is enabled and faster on NVIDIA; no speed percentage published. Only helps IQ2_XS / IQ2_M quants.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35243",
+          "author": "ggml-org/llama.cpp"
+        },
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35307",
+          "author": "ggml-org/llama.cpp"
+        }
+      ]
+    },
+    {
+      "title": "chonk.cpp v1.2.2",
+      "why": "Follow-up to Sunday's lead. Released Sun Dec 20 5:14pm CT: fixes borrowed expert-cache slots around graph reallocation, adds vision via --mmproj, release builds disable native CPU tuning. No new speed claims.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://github.com/V3sr/chonk.cpp/releases/tag/v1.2.2",
+          "author": "V3sr/chonk.cpp"
         }
       ]
     }
