@@ -1,55 +1,63 @@
 {
-  "last_updated": "2026-12-21T11:31:43.073Z",
+  "last_updated": "2026-12-22T11:35:30.545Z",
   "topics": [
     {
-      "title": "llama.cpp MoE cache warmup at model load (#35301, b13563)",
-      "why": "Merged Mon Dec 21 1:47am CT. Populates the MoE expert cache during load, on by default (LLAMA_MOE_CACHE_WARMUP=0 disables), so the first request does not prompt-process with an empty cache. Author logs on Strix Halo 128GiB, DeepSeek V4 Flash UD-Q4_K_XL with --cpu-moe: ~10k-token prompt processing 229 s to 115 s, plus 26 s warmup at load.",
+      "title": "Unsloth v0.1.940-beta: small-GPU speedups, Muse Glimmer 1.5 vision, Claude Desktop local hookup",
+      "why": "Published Mon Dec 21 7:07am CT. Claims ~2x faster NemoChonk and up to 65% faster Inkling-2-Mini replies on small GPUs, adds Muse Glimmer 1.5 vision (17GB RAM guide), connects Claude Desktop/CLI to local models (unsloth start claude --app), and adds adjustable auto-compaction across tool calls and reasoning.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/35301",
-          "author": "ggml-org/llama.cpp"
+          "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta",
+          "author": "unslothai"
         }
       ]
     },
     {
-      "title": "Starship Flight 16 retargeted to Monday Dec 21, 3:00pm CT",
-      "why": "Sunday's attempt scrubbed about 21 minutes before liftoff after a significant leak in the ground-side propellant loading system. SpaceX lists Monday Dec 21, window 3:00-4:15pm CT. Tuesday Dec 22 is the last 2026 attempt before a stand-down until Jan 4, 2027.",
+      "title": "llama.cpp --kv-offload-dir (#34174) for sparse-attention K/V disk offload",
+      "why": "Merged Mon Dec 21 9:00am CT (tip b13604). Maps sparse-attention layer K/V cache to an unlinked file via OS page cache (hot rows stay in RAM, rest on disk; indexer/recurrent layers stay on GPU) for context beyond VRAM/RAM. Also landed CUDA mma layout for dp4a MMQ (#35431) and token-aware Muse Glimmer/Spark parser (#35283).",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://www.spacex.com/launches/starship-flight-16",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/34174",
+          "author": "ggml-org"
+        },
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35431",
+          "author": "ggml-org"
+        }
+      ]
+    },
+    {
+      "title": "SpaceX Starship Flight 16: first V3 booster catch, 24 Starlink V3 deployed, Ship 43 catch watch today",
+      "why": "Launched Mon Dec 21 3:14pm CT from Starbase Pad 2. Booster 23 (first V3 Super Heavy) caught by Pad 2 chopsticks despite an engine-out on landing burn. Ship 43 reached ~275 km orbit, deployed all 24 Starlink V3 satellites (up to 24 Tbps) by 4:30pm CT, passed mid-Chile go/no-go at 10:14pm CT, and is on track for a Starbase ship catch attempt Tue Dec 22 afternoon CT.",
+      "engagement": 79495,
+      "posts": [
+        {
+          "url": "https://x.com/SpaceX/status/2135123539711697034",
           "author": "SpaceX"
         },
         {
-          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-          "author": "Spaceflight Now"
-        }
-      ]
-    },
-    {
-      "title": "llama.cpp CUDA prefill path for IQ2_XS (#35243) and IQ2_S (#35307)",
-      "why": "Re-quantizes IQ2_XS and IQ2_S weights to Q8_0 on load so MMQ can use faster tensor-core dots, same idea as Sunday's Q2_K/Q3_K change. Author says it is enabled and faster on NVIDIA; no speed percentage published. Only helps IQ2_XS / IQ2_M quants.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/35243",
-          "author": "ggml-org/llama.cpp"
+          "url": "https://x.com/SpaceX/status/2135140756843069584",
+          "author": "SpaceX"
         },
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/35307",
-          "author": "ggml-org/llama.cpp"
+          "url": "https://x.com/SpaceX/status/2135227328619819122",
+          "author": "SpaceX"
         }
       ]
     },
     {
-      "title": "chonk.cpp v1.2.2",
-      "why": "Follow-up to Sunday's lead. Released Sun Dec 20 5:14pm CT: fixes borrowed expert-cache slots around graph reallocation, adds vision via --mmproj, release builds disable native CPU tuning. No new speed claims.",
-      "engagement": 0,
+      "title": "Grok Build CLI adds macOS, Windows, and Linux cloud-agent VMs",
+      "why": "Announced Mon Dec 21 4:36pm CT. Prefix prompts with & for cloud runs or /project for parallel agent teams that keep working after closing the terminal; same day Grok Build added Claude Opus 5.6 and Sonnet 5.6.",
+      "engagement": 1486,
       "posts": [
         {
-          "url": "https://github.com/V3sr/chonk.cpp/releases/tag/v1.2.2",
-          "author": "V3sr/chonk.cpp"
+          "url": "https://x.com/build/status/2135142326679019936",
+          "author": "build"
+        },
+        {
+          "url": "https://x.com/build/status/2135109293951406285",
+          "author": "build"
         }
       ]
     }
