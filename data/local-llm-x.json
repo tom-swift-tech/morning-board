@@ -1,63 +1,78 @@
 {
-  "last_updated": "2026-12-22T11:35:30.545Z",
+  "last_updated": "2026-12-23T11:41:00.214Z",
   "topics": [
     {
-      "title": "Unsloth v0.1.940-beta: small-GPU speedups, Muse Glimmer 1.5 vision, Claude Desktop local hookup",
-      "why": "Published Mon Dec 21 7:07am CT. Claims ~2x faster NemoChonk and up to 65% faster Inkling-2-Mini replies on small GPUs, adds Muse Glimmer 1.5 vision (17GB RAM guide), connects Claude Desktop/CLI to local models (unsloth start claude --app), and adds adjustable auto-compaction across tool calls and reasoning.",
+      "title": "llama.cpp b13633: CUDA grouped MMVQ mat-vecs (#34307) + Vulkan FP8 KV Flash Attention (#35377)",
+      "why": "Merged Tue Dec 22 11:04am CT (shipped in b13633; tip now b13654). Groups CUDA MMVQ mat-vecs sharing src1 (e.g., Q/K/V) into one launch and quantizes src1 once; author reports +5.6% tg128 on Inkling-2-Mini and +2.6%–5.2% on five other models on an RTX 5090. Same window also landed Vulkan FP8 KV Flash Attention (#35377), Inkling OUT_PROD depth mix (#35255), and DFlash --moe-cache-fit support (#35189).",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta",
-          "author": "unslothai"
-        }
-      ]
-    },
-    {
-      "title": "llama.cpp --kv-offload-dir (#34174) for sparse-attention K/V disk offload",
-      "why": "Merged Mon Dec 21 9:00am CT (tip b13604). Maps sparse-attention layer K/V cache to an unlinked file via OS page cache (hot rows stay in RAM, rest on disk; indexer/recurrent layers stay on GPU) for context beyond VRAM/RAM. Also landed CUDA mma layout for dp4a MMQ (#35431) and token-aware Muse Glimmer/Spark parser (#35283).",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/34174",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/34307",
           "author": "ggml-org"
         },
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/35431",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35377",
           "author": "ggml-org"
         }
       ]
     },
     {
-      "title": "SpaceX Starship Flight 16: first V3 booster catch, 24 Starlink V3 deployed, Ship 43 catch watch today",
-      "why": "Launched Mon Dec 21 3:14pm CT from Starbase Pad 2. Booster 23 (first V3 Super Heavy) caught by Pad 2 chopsticks despite an engine-out on landing burn. Ship 43 reached ~275 km orbit, deployed all 24 Starlink V3 satellites (up to 24 Tbps) by 4:30pm CT, passed mid-Chile go/no-go at 10:14pm CT, and is on track for a Starbase ship catch attempt Tue Dec 22 afternoon CT.",
-      "engagement": 79495,
+      "title": "SpaceX Starship Flight 16 catches Ship 43 — first full orbital rocket recovery",
+      "why": "Following Mon Dec 21 launch and Booster 23 V3 catch, Ship 43 deployed 24 Starlink V3 satellites (all contacted), spent ~22 hours in orbit, reentered, and was caught by Mechazilla at Starbase Tue Dec 22 ~1:46pm CT. Elon Musk says both booster and ship are in good shape and will be reflown.",
+      "engagement": 72987,
       "posts": [
         {
-          "url": "https://x.com/SpaceX/status/2135123539711697034",
+          "url": "https://www.spacex.com/launches/starship-flight-16",
           "author": "SpaceX"
         },
         {
-          "url": "https://x.com/SpaceX/status/2135140756843069584",
+          "url": "https://x.com/SpaceX/status/2135462114399494413",
           "author": "SpaceX"
         },
         {
-          "url": "https://x.com/SpaceX/status/2135227328619819122",
+          "url": "https://x.com/SpaceX/status/2135491927021932996",
           "author": "SpaceX"
         }
       ]
     },
     {
-      "title": "Grok Build CLI adds macOS, Windows, and Linux cloud-agent VMs",
-      "why": "Announced Mon Dec 21 4:36pm CT. Prefix prompts with & for cloud runs or /project for parallel agent teams that keep working after closing the terminal; same day Grok Build added Claude Opus 5.6 and Sonnet 5.6.",
-      "engagement": 1486,
+      "title": "SpaceXSI / xAI EU AI Act filing discloses 'Grok 121626'",
+      "why": "A six-page EU AI Act public training summary (dated Dec 17, surfaced Dec 22–23) names Grok 121626 with no public launch post, stating it was placed on the EU market Dec 17 and trained on >10T text tokens including anonymized Cursor workflow data.",
+      "engagement": 0,
       "posts": [
         {
-          "url": "https://x.com/build/status/2135142326679019936",
-          "author": "build"
+          "url": "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-121626-c15c42d5.pdf",
+          "author": "xAI"
         },
         {
-          "url": "https://x.com/build/status/2135109293951406285",
-          "author": "build"
+          "url": "https://thegoldstandard.news/article/xai-spacexsi-discloses-grok-121626-eu-training-summary",
+          "author": "The Gold Standard"
+        }
+      ]
+    },
+    {
+      "title": "ComfyUI merges built-in ForecastCache node (#18626) for faster MiniMax-H3 sampling",
+      "why": "Merged Tue Dec 22 5:09am CT. Experimental DIFFUSION_MODEL wrapper from Kijai next to EasyCache that forecasts skipped sampling steps instead of reusing stale output, fitting audio and video streams separately (ComfyUI Wiki cites 1.92x speedup on MiniMax-H3).",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://github.com/Comfy-Org/ComfyUI/pull/18626",
+          "author": "Comfy-Org"
+        }
+      ]
+    },
+    {
+      "title": "LM Studio launches Bionic for iOS (remote local agents over LM Link)",
+      "why": "Released Tue Dec 22. Pairs iPhone/iPad with desktop Bionic or headless llmster servers over end-to-end encrypted LM Link to run/inspect remote agent sessions (files, shell, diffs, tool approvals) plus standalone local/on-device/cloud model chat. Android coming next.",
+      "engagement": 336,
+      "posts": [
+        {
+          "url": "https://lmstudio.ai/blog/bionic-ios",
+          "author": "LM Studio"
+        },
+        {
+          "url": "https://x.com/lmstudio/status/2135466080260804628",
+          "author": "lmstudio"
         }
       ]
     }
