@@ -1,78 +1,82 @@
 {
-  "last_updated": "2026-12-23T11:41:00.214Z",
+  "last_updated": "2026-12-24T11:38:48.048Z",
   "topics": [
     {
-      "title": "llama.cpp b13633: CUDA grouped MMVQ mat-vecs (#34307) + Vulkan FP8 KV Flash Attention (#35377)",
-      "why": "Merged Tue Dec 22 11:04am CT (shipped in b13633; tip now b13654). Groups CUDA MMVQ mat-vecs sharing src1 (e.g., Q/K/V) into one launch and quantizes src1 once; author reports +5.6% tg128 on Inkling-2-Mini and +2.6%–5.2% on five other models on an RTX 5090. Same window also landed Vulkan FP8 KV Flash Attention (#35377), Inkling OUT_PROD depth mix (#35255), and DFlash --moe-cache-fit support (#35189).",
+      "title": "Ollama v0.40.26-rc1 adds experimental native agent runtime (`ollama run -x`)",
+      "why": "Released Wed Dec 23 10:43pm CT (PR #20443). Adds an experimental built-in coding/tool agent to `ollama run -x` that reads/edits files, runs tests, and iterates with local or cloud tool-calling models, with `/model` switching, JSON chat save/load (#20819), and `--auto` (reviewer-gated) / `--yolo` headless modes.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/34307",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+          "author": "ollama"
+        },
+        {
+          "url": "https://github.com/ollama/ollama/pull/20443",
+          "author": "ollama"
+        }
+      ]
+    },
+    {
+      "title": "llama.cpp b13667: CUDA MoE shared-expert overlap with async PCIe cache fills (#35512)",
+      "why": "Merged Wed Dec 23 10:48am CT (shipped in b13667; tip now b13683). Reorders CUDA graphs (`GGML_CUDA_CACHE_OVERLAP=1` default) so MoE shared-expert compute runs in parallel with async cache transfers: +1.3–1.4% decode on Qwen3.5-35B-A3B-Q8_0 (RTX PRO 6000 Blackwell), with larger gains expected on lower-bandwidth GPUs or bigger shared experts. Same window also added sm_80 cuBLAS/MMQ heuristic (#35247) and DFlash target-device feature gather (#35642).",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35512",
           "author": "ggml-org"
         },
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/35377",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13667",
           "author": "ggml-org"
         }
       ]
     },
     {
-      "title": "SpaceX Starship Flight 16 catches Ship 43 — first full orbital rocket recovery",
-      "why": "Following Mon Dec 21 launch and Booster 23 V3 catch, Ship 43 deployed 24 Starlink V3 satellites (all contacted), spent ~22 hours in orbit, reentered, and was caught by Mechazilla at Starbase Tue Dec 22 ~1:46pm CT. Elon Musk says both booster and ship are in good shape and will be reflown.",
-      "engagement": 72987,
+      "title": "ComfyUI v0.50.0 drops transformers dependency + Ideogram 4.6 Layerize",
+      "why": "Released Wed Dec 23 5:44pm CT. Replaces `transformers` with `tokenizers` directly (#18481), optimizes resident quantized weights for GEMM (#17861), lowers solid remesh VRAM (#18506), adds Kandinsky ImageSR 2.0 (#18511), and adds Ideogram 4.6 Layerize (10–36 object layers).",
+      "engagement": 102,
       "posts": [
         {
-          "url": "https://www.spacex.com/launches/starship-flight-16",
-          "author": "SpaceX"
-        },
-        {
-          "url": "https://x.com/SpaceX/status/2135462114399494413",
-          "author": "SpaceX"
-        },
-        {
-          "url": "https://x.com/SpaceX/status/2135491927021932996",
-          "author": "SpaceX"
-        }
-      ]
-    },
-    {
-      "title": "SpaceXSI / xAI EU AI Act filing discloses 'Grok 121626'",
-      "why": "A six-page EU AI Act public training summary (dated Dec 17, surfaced Dec 22–23) names Grok 121626 with no public launch post, stating it was placed on the EU market Dec 17 and trained on >10T text tokens including anonymized Cursor workflow data.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-121626-c15c42d5.pdf",
-          "author": "xAI"
-        },
-        {
-          "url": "https://thegoldstandard.news/article/xai-spacexsi-discloses-grok-121626-eu-training-summary",
-          "author": "The Gold Standard"
-        }
-      ]
-    },
-    {
-      "title": "ComfyUI merges built-in ForecastCache node (#18626) for faster MiniMax-H3 sampling",
-      "why": "Merged Tue Dec 22 5:09am CT. Experimental DIFFUSION_MODEL wrapper from Kijai next to EasyCache that forecasts skipped sampling steps instead of reusing stale output, fitting audio and video streams separately (ComfyUI Wiki cites 1.92x speedup on MiniMax-H3).",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://github.com/Comfy-Org/ComfyUI/pull/18626",
+          "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
           "author": "Comfy-Org"
+        },
+        {
+          "url": "https://x.com/ComfyUI/status/2135834657782714666",
+          "author": "ComfyUI"
         }
       ]
     },
     {
-      "title": "LM Studio launches Bionic for iOS (remote local agents over LM Link)",
-      "why": "Released Tue Dec 22. Pairs iPhone/iPad with desktop Bionic or headless llmster servers over end-to-end encrypted LM Link to run/inspect remote agent sessions (files, shell, diffs, tool approvals) plus standalone local/on-device/cloud model chat. Android coming next.",
-      "engagement": 336,
+      "title": "SpaceX + SoftBank sign Starlink Mobile V2 agreement for Japan",
+      "why": "Announced Wed Dec 23 8:39pm CT. SoftBank will deploy Starlink Mobile V2 direct-to-cell service in Japan; SpaceX says V2 delivers 100x the data density of V1 and adds native voice calls alongside high-speed data and streaming.",
+      "engagement": 876,
       "posts": [
         {
-          "url": "https://lmstudio.ai/blog/bionic-ios",
-          "author": "LM Studio"
+          "url": "https://x.com/Starlink/status/2135928205945221402",
+          "author": "Starlink"
         },
         {
-          "url": "https://x.com/lmstudio/status/2135466080260804628",
-          "author": "lmstudio"
+          "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261224_01/",
+          "author": "SoftBank"
+        }
+      ]
+    },
+    {
+      "title": "Z.ai open-weights GLM-5.4 (754B Loop Transformer)",
+      "why": "Released Wed Dec 23 9:49am CT under the permissive GLM-5.4 License (~754B total params, ~780 GB MXFP8). First flagship Loop Transformer; runs on SGLang, vLLM, TokenSpeed, and Transformers. Way too large for consumer GPUs today; llama.cpp text-support PR #35707 is open.",
+      "engagement": 10108,
+      "posts": [
+        {
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "author": "zai-org"
+        },
+        {
+          "url": "https://x.com/Zai_org/status/2135764857261838341",
+          "author": "Zai_org"
+        },
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35707",
+          "author": "ggml-org"
         }
       ]
     }
