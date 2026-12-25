@@ -1,82 +1,74 @@
 {
-  "last_updated": "2026-12-24T11:38:48.048Z",
+  "last_updated": "2026-12-25T11:33:48.584Z",
   "topics": [
     {
-      "title": "Ollama v0.40.26-rc1 adds experimental native agent runtime (`ollama run -x`)",
-      "why": "Released Wed Dec 23 10:43pm CT (PR #20443). Adds an experimental built-in coding/tool agent to `ollama run -x` that reads/edits files, runs tests, and iterates with local or cloud tool-calling models, with `/model` switching, JSON chat save/load (#20819), and `--auto` (reviewer-gated) / `--yolo` headless modes.",
+      "title": "Fermion Research Neutrino-2 compresses 26.4B Inkling-2-Mini to 4.80 GB",
+      "why": "10.87x compression of Thinking Machines Lab's 26.4B looped reasoning model; vendor benchmarks claim 98.8% retention across 9 evals (86.97% vs 88.01%). Runs on NVIDIA RTX 20–50 GPUs (8 GB+ VRAM; 16 GB holds full 131K context via 4-bit Fermion-KV) and Apple Silicon (102 tok/s on 16 GB M5 MacBook Air with spec-decode head). Caveats: custom fermion-research runtime, compiled Fermion-KV binary, community license.",
+      "engagement": 352,
+      "posts": [
+        {
+          "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+          "author": "FermionResearch"
+        },
+        {
+          "url": "https://www.fermionresearch.com/research/neutrino-2/",
+          "author": "FermionResearch"
+        }
+      ]
+    },
+    {
+      "title": "llama.cpp b13684–b13710: GLM-5.4 mainline (#35707) + MoE host-RAM mmap skip (#35518)",
+      "why": "Merged GLM-5.4 text support (#35707 in b13688, Dec 24 7:02am CT) and skipped whole-file startup mmap prefetch when MoE experts are host-resident (#35518 in b13698, Dec 24 12:41pm CT), plus fused softmax sweeps (#26468 in b13695).",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
-          "author": "ollama"
-        },
-        {
-          "url": "https://github.com/ollama/ollama/pull/20443",
-          "author": "ollama"
-        }
-      ]
-    },
-    {
-      "title": "llama.cpp b13667: CUDA MoE shared-expert overlap with async PCIe cache fills (#35512)",
-      "why": "Merged Wed Dec 23 10:48am CT (shipped in b13667; tip now b13683). Reorders CUDA graphs (`GGML_CUDA_CACHE_OVERLAP=1` default) so MoE shared-expert compute runs in parallel with async cache transfers: +1.3–1.4% decode on Qwen3.5-35B-A3B-Q8_0 (RTX PRO 6000 Blackwell), with larger gains expected on lower-bandwidth GPUs or bigger shared experts. Same window also added sm_80 cuBLAS/MMQ heuristic (#35247) and DFlash target-device feature gather (#35642).",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/35512",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13710",
           "author": "ggml-org"
-        },
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13667",
-          "author": "ggml-org"
-        }
-      ]
-    },
-    {
-      "title": "ComfyUI v0.50.0 drops transformers dependency + Ideogram 4.6 Layerize",
-      "why": "Released Wed Dec 23 5:44pm CT. Replaces `transformers` with `tokenizers` directly (#18481), optimizes resident quantized weights for GEMM (#17861), lowers solid remesh VRAM (#18506), adds Kandinsky ImageSR 2.0 (#18511), and adds Ideogram 4.6 Layerize (10–36 object layers).",
-      "engagement": 102,
-      "posts": [
-        {
-          "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
-          "author": "Comfy-Org"
-        },
-        {
-          "url": "https://x.com/ComfyUI/status/2135834657782714666",
-          "author": "ComfyUI"
-        }
-      ]
-    },
-    {
-      "title": "SpaceX + SoftBank sign Starlink Mobile V2 agreement for Japan",
-      "why": "Announced Wed Dec 23 8:39pm CT. SoftBank will deploy Starlink Mobile V2 direct-to-cell service in Japan; SpaceX says V2 delivers 100x the data density of V1 and adds native voice calls alongside high-speed data and streaming.",
-      "engagement": 876,
-      "posts": [
-        {
-          "url": "https://x.com/Starlink/status/2135928205945221402",
-          "author": "Starlink"
-        },
-        {
-          "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261224_01/",
-          "author": "SoftBank"
-        }
-      ]
-    },
-    {
-      "title": "Z.ai open-weights GLM-5.4 (754B Loop Transformer)",
-      "why": "Released Wed Dec 23 9:49am CT under the permissive GLM-5.4 License (~754B total params, ~780 GB MXFP8). First flagship Loop Transformer; runs on SGLang, vLLM, TokenSpeed, and Transformers. Way too large for consumer GPUs today; llama.cpp text-support PR #35707 is open.",
-      "engagement": 10108,
-      "posts": [
-        {
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "author": "zai-org"
-        },
-        {
-          "url": "https://x.com/Zai_org/status/2135764857261838341",
-          "author": "Zai_org"
         },
         {
           "url": "https://github.com/ggml-org/llama.cpp/pull/35707",
           "author": "ggml-org"
+        },
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35518",
+          "author": "ggml-org"
+        }
+      ]
+    },
+    {
+      "title": "vLLM v0.36.0 adds Qwen4 MoE, Molmo3, Cohere Transcribe 2.0",
+      "why": "Released Dec 25 4:21am CT (1,055 commits). Adds Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU (with NVFP4 recipes), Amazon-FMR Ergo, Molmo3 multimodal, Cohere Transcribe 2.0, and native FP8-KV attention on Hopper SM90.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+          "author": "vllm-project"
+        }
+      ]
+    },
+    {
+      "title": "xAI picks 1.8T looped model for Grok 4.8 (beta after Christmas) and starts 3.6T looped training",
+      "why": "Elon Musk posted Dec 24 4:08pm CT that the 1.8T looped model far outperformed the 1.7T unlooped model, is now in RL, and will ship at least a beta shortly after Christmas; a 3.6T looped model started training (~20 days to completion).",
+      "engagement": 42838,
+      "posts": [
+        {
+          "url": "https://x.com/elonmusk/status/2136222634945790377",
+          "author": "elonmusk"
+        }
+      ]
+    },
+    {
+      "title": "SpaceX confirms Ukraine 80 mph Starshield Roaming cap; Starlink 15-21 slips to Dec 26",
+      "why": "SpaceX confirmed it set an 80 mph travel cap on ~3,500 U.S. Air Force-managed Starshield Roaming lines in Ukraine in October over unauthorized drone use, lifted it in Ukrainian-controlled areas, and kept it in Russian-controlled territory. Falcon 9 Starlink Group 15-21 aborted at T-27s Wed (aircraft in range), now NET Sat Dec 26 1:18pm CT.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+          "author": "Breaking Defense"
+        },
+        {
+          "url": "https://keeptrack.space/x-report/spacex-brief-2026-12-24",
+          "author": "KeepTrack"
         }
       ]
     }
