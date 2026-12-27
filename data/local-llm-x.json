@@ -1,59 +1,47 @@
 {
-  "last_updated": "2026-12-26T12:39:34.672Z",
+  "last_updated": "2026-12-27T12:33:23Z",
   "topics": [
     {
-      "title": "ISTA-DASLab Muse-Glimmer-1.5-30B GSQ-RCO GGUF fits 30B dense multimodal in 9.94 GB VRAM",
-      "why": "Standard llama.cpp non-uniform GGUF (Apache 2.0, uploaded Dec 21–23, 944k downloads). IQ3_XXS puts 9.94 GB on GPU with the 2.69 GB BF16 token embedding in system RAM — fits CITADEL's 16 GB RTX 4080 SUPER with room for the 2.06 GB Q8_0 vision projector or 1.88 GB DFlash-2 draft. Author reports 99.7% retention of base average (93.66 vs 93.93 across AIME25, GPQA-Diamond, LiveCodeBench v6).",
-      "engagement": 481,
+      "title": "llama.cpp fixes --moe-cache-fit giving up early on mismatched GPUs",
+      "why": "PR #35961 (merged Sat 5:34pm CT) adds more fit tries when primary and secondary GPUs differ a lot in size, like CITADEL's 4080 SUPER + 3060.",
+      "engagement": 0,
       "posts": [
         {
-          "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35961",
+          "author": "ggml-org/llama.cpp"
+        }
+      ]
+    },
+    {
+      "title": "ISTA-DASLab GSQ-RCO GGUFs of NemoChonk Nano 95B (26.5–38.3 GB on GPU)",
+      "why": "Five standard llama.cpp GGUF builds; author reports IQ3_S at 99.9% and IQ2_XXS at 95.8% of reference average. Smallest builds are in range of CITADEL's 28 GB combined VRAM.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
           "author": "ISTA-DASLab"
         }
       ]
     },
     {
-      "title": "SpaceX/xAI training 3.6T looped Grok on 220k GB300s in ~20 days on new C/C++ stack",
-      "why": "Elon Musk detailed the new first-principles C/C++ training stack: ~20 days to train a 3.6T looped (k=2) model over a ~130T token horizon on 220k GB300s (vs >6 months on the old JAX stack capped around ~45k GPUs), with rack power peaking ~90% of Nvidia MaxP in BF16. He added the 1.8T looped model is currently in RL and 'Dynamic looping is next.'",
-      "engagement": 40768,
-      "posts": [
-        {
-          "url": "https://x.com/elonmusk/status/2136508265571721228",
-          "author": "elonmusk"
-        },
-        {
-          "url": "https://x.com/elonmusk/status/2136610716605878511",
-          "author": "elonmusk"
-        },
-        {
-          "url": "https://x.com/elonmusk/status/2136622744225657059",
-          "author": "elonmusk"
-        },
-        {
-          "url": "https://x.com/elonmusk/status/2136743953839849542",
-          "author": "elonmusk"
-        }
-      ]
-    },
-    {
-      "title": "NVIDIA open-sources NVlabs/nanolize (nano-code2video) for editable 3D Blender scenes from code",
-      "why": "Apache 2.0 agent harness and skill that turns a written brief into editable 3D Blender scenes and 4K video via code rather than raw pixels (demoed with a 40s 4K rally car scene with 480 Hz tire physics).",
-      "engagement": 3291,
-      "posts": [
-        {
-          "url": "https://github.com/NVlabs/nanolize",
-          "author": "NVlabs"
-        }
-      ]
-    },
-    {
-      "title": "SpaceX Starlink Group 15-21 targets 2:00 PM CT today from Vandenberg",
-      "why": "Falcon 9 launch of 27 Starlink satellites from Vandenberg SLC-4E shifted slightly to 2:00 PM CT (20:00 UTC) today, Sat Dec 26.",
+      "title": "Falcon 9 Starlink 15-21 launches; first F9 Starlink since late October",
+      "why": "Lifted off Sat Dec 26 4:28pm CT from Vandenberg with 27 satellites; only one more F9 Starlink launch appears scheduled.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://www.everylaunch.space/launches/falcon-9-block-5-starlink-group-15-21",
-          "author": "EveryLaunch"
+          "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+          "author": "Spaceflight Now"
+        }
+      ]
+    },
+    {
+      "title": "llama.cpp CUDA strided batched GEMM speeds multi-user prefill",
+      "why": "PR #35989 (b13731) replaces per-matrix cuBLAS calls found while profiling Qwen4-35B-A3B multi-user prefill against vLLM.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35989",
+          "author": "ggml-org/llama.cpp"
         }
       ]
     }
