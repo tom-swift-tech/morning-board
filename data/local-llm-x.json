@@ -1,46 +1,35 @@
 {
-  "last_updated": "2026-12-27T12:33:23Z",
+  "last_updated": "2026-12-28T11:37:00Z",
   "topics": [
     {
-      "title": "llama.cpp fixes --moe-cache-fit giving up early on mismatched GPUs",
-      "why": "PR #35961 (merged Sat 5:34pm CT) adds more fit tries when primary and secondary GPUs differ a lot in size, like CITADEL's 4080 SUPER + 3060.",
+      "title": "llama.cpp adds opt-in BF16 activations (--act-type bf16)",
+      "why": "Faster prefill on CUDA for Qwen4-35B-A3B and others (author: +7-8% on RTX 5090, +36% on DGX Spark); decode flat; needs all layers on GPU, no MoE cache.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/35961",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/33975",
           "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "ISTA-DASLab GSQ-RCO GGUFs of NemoChonk Nano 95B (26.5–38.3 GB on GPU)",
-      "why": "Five standard llama.cpp GGUF builds; author reports IQ3_S at 99.9% and IQ2_XXS at 95.8% of reference average. Smallest builds are in range of CITADEL's 28 GB combined VRAM.",
+      "title": "llama.cpp CUDA kernels for skinny matrices (Qwen4 decode)",
+      "why": "+2-3% decode for Qwen4-35B-A3B on NVIDIA per author benches.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
-          "author": "ISTA-DASLab"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/36014",
+          "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "Falcon 9 Starlink 15-21 launches; first F9 Starlink since late October",
-      "why": "Lifted off Sat Dec 26 4:28pm CT from Vandenberg with 27 satellites; only one more F9 Starlink launch appears scheduled.",
+      "title": "llama-server keeps prompt cache across conversations sharing a system prompt",
+      "why": "Switching between chats no longer reprocesses the long shared prompt each time.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
-          "author": "Spaceflight Now"
-        }
-      ]
-    },
-    {
-      "title": "llama.cpp CUDA strided batched GEMM speeds multi-user prefill",
-      "why": "PR #35989 (b13731) replaces per-matrix cuBLAS calls found while profiling Qwen4-35B-A3B multi-user prefill against vLLM.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/35989",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35898",
           "author": "ggml-org/llama.cpp"
         }
       ]
