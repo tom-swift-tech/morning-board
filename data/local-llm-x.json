@@ -1,40 +1,47 @@
 {
-  "last_updated": "2026-12-29T11:33:20Z",
+  "last_updated": "2026-12-30T11:33:07.545Z",
   "topics": [
     {
-      "title": "Unsloth v0.1.943-beta: Dynamic v3.5 Qwen4-35B-A3B GGUFs",
-      "why": "New UD3.5 Qwen4 quants (Unsloth: strongest on Terminal Bench 4.1) and up to 1.7x faster Qwen4 long-prompt reading on 12-16 GB NVIDIA GPUs.",
+      "title": "llama.cpp #36163: leaner small-K MMVQ kernel (CUDA/HIP)",
+      "why": "Cuts loop overhead in the decode matvec path; author measured +3.6% decode on Qwen3.5 35B-A3B (ROCm). Shared CUDA code, NVIDIA numbers not posted.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta",
-          "author": "unslothai"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/36163",
+          "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "llama.cpp CUDA FP8 MoE few-row MMQ + MiniCPM-o 5.5",
-      "why": "#35548 few-row MMQ for F8_E4M3 MUL_MAT_ID, #36068 MMVQ refactor, MiniCPM-o 5.5 text+vision support.",
+      "title": "llama.cpp #33537: dflash draft graphs stop bloating the reserve buffer",
+      "why": "Less wasted VRAM when running speculative decoding with a draft model.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/35548",
-          "author": "ggml-org"
-        },
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/35686",
-          "author": "ggml-org"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/33537",
+          "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "llama.cpp supports Microsoft BitNet b1.58 2B4T",
-      "why": "#36177 merged; both Microsoft BitNet checkpoints now convert.",
+      "title": "llama-server prompt cache files now created 0600",
+      "why": "Disk prompt cache no longer world-readable.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/36177",
-          "author": "ggml-org"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35700",
+          "author": "ggml-org/llama.cpp"
+        }
+      ]
+    },
+    {
+      "title": "Falcon 9 USSF-494 slips to Jan 3",
+      "why": "Weather scrub Tue; new target Sat Jan 3 7:20 PM CT from Vandenberg.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+          "author": "Spaceflight Now"
         }
       ]
     }
