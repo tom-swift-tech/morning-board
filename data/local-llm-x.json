@@ -1,47 +1,51 @@
 {
-  "last_updated": "2026-12-30T11:33:07.545Z",
+  "last_updated": "2026-12-31T11:37:58Z",
   "topics": [
     {
-      "title": "llama.cpp #36163: leaner small-K MMVQ kernel (CUDA/HIP)",
-      "why": "Cuts loop overhead in the decode matvec path; author measured +3.6% decode on Qwen3.5 35B-A3B (ROCm). Shared CUDA code, NVIDIA numbers not posted.",
+      "title": "llama.cpp #36189: CUDA MoE expert routing uses counting sort",
+      "why": "Removes a host-side scan bottleneck in mul_mat_id for many-expert MoE; author's synthetic op timings 1.4-2.1x faster (ROCm). Merged Dec 30.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/36163",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/36189",
           "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "llama.cpp #33537: dflash draft graphs stop bloating the reserve buffer",
-      "why": "Less wasted VRAM when running speculative decoding with a draft model.",
+      "title": "llama.cpp #36325: CUDA flash attention F16 overflow fix",
+      "why": "Fixes inf results from F16 accumulator overflow in FA MMA/tile kernels. Merged Dec 31.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/33537",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/36325",
           "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "llama-server prompt cache files now created 0600",
-      "why": "Disk prompt cache no longer world-readable.",
+      "title": "llama.cpp #35929: native DFly2 speculative decoding for HY4 Flash",
+      "why": "Uses AngelSlim draft GGUF with no conversion; works in llama-server. Merged Dec 30.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/35700",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35929",
           "author": "ggml-org/llama.cpp"
         }
       ]
     },
     {
-      "title": "Falcon 9 USSF-494 slips to Jan 3",
-      "why": "Weather scrub Tue; new target Sat Jan 3 7:20 PM CT from Vandenberg.",
+      "title": "NYT: SpaceX distilled Claude into Grok; Musk says Anthropic access restored",
+      "why": "NYT report Dec 30; Anthropic cut SpaceX/Tesla access in November; Musk disputes and says access restored (Bloomberg).",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
-          "author": "Spaceflight Now"
+          "url": "https://www.staradvertiser.com/2026/12/30/breaking-news/spacex-used-anthropics-ai-to-train-grok-sources-say/",
+          "author": "New York Times"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+          "author": "Bloomberg"
         }
       ]
     }
