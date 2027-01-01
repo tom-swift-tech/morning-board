@@ -1,51 +1,55 @@
 {
-  "last_updated": "2026-12-31T11:37:58Z",
+  "last_updated": "2027-01-01T11:34:18.077Z",
   "topics": [
     {
-      "title": "llama.cpp #36189: CUDA MoE expert routing uses counting sort",
-      "why": "Removes a host-side scan bottleneck in mul_mat_id for many-expert MoE; author's synthetic op timings 1.4-2.1x faster (ROCm). Merged Dec 30.",
+      "title": "llama.cpp v1.3.0 released",
+      "why": "Big rollup: disk-backed MoE cache tier with auto fitting, BF16 activations, sparse-KV offload, persistent server prompt cache, llama serve, new pre-tokenizer; new models incl. GLM-5.4, NemoChonk, Glimmer 1.5.",
       "engagement": 0,
       "posts": [
         {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/36189",
-          "author": "ggml-org/llama.cpp"
-        }
-      ]
-    },
-    {
-      "title": "llama.cpp #36325: CUDA flash attention F16 overflow fix",
-      "why": "Fixes inf results from F16 accumulator overflow in FA MMA/tile kernels. Merged Dec 31.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/36325",
-          "author": "ggml-org/llama.cpp"
-        }
-      ]
-    },
-    {
-      "title": "llama.cpp #35929: native DFly2 speculative decoding for HY4 Flash",
-      "why": "Uses AngelSlim draft GGUF with no conversion; works in llama-server. Merged Dec 30.",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://github.com/ggml-org/llama.cpp/pull/35929",
-          "author": "ggml-org/llama.cpp"
-        }
-      ]
-    },
-    {
-      "title": "NYT: SpaceX distilled Claude into Grok; Musk says Anthropic access restored",
-      "why": "NYT report Dec 30; Anthropic cut SpaceX/Tesla access in November; Musk disputes and says access restored (Bloomberg).",
-      "engagement": 0,
-      "posts": [
-        {
-          "url": "https://www.staradvertiser.com/2026/12/30/breaking-news/spacex-used-anthropics-ai-to-train-grok-sources-say/",
-          "author": "New York Times"
+          "url": "https://github.com/ggml-org/llama.cpp/pull/36418",
+          "author": "ggml-org"
         },
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
-          "author": "Bloomberg"
+          "url": "https://github.com/ggml-org/llama.cpp/releases",
+          "author": "ggml-org"
+        }
+      ]
+    },
+    {
+      "title": "DFly2 speculative works with quantized KV + mmproj",
+      "why": "HY4.1 Flash code copy 70 -> 134 t/s (q8_0 KV) / 181 t/s (q4_0) on RTX PRO 6000.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/36345",
+          "author": "ggml-org"
+        }
+      ]
+    },
+    {
+      "title": "llama.cpp graph arenas per topology",
+      "why": "Spec decoding and multi-sequence serving stop rebuilding graphs / re-capturing CUDA graphs. No tok/s numbers yet.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/31156",
+          "author": "ggml-org"
+        }
+      ]
+    },
+    {
+      "title": "Grok 5 limited beta; AA Intelligence Index 60",
+      "why": "+25 vs Grok 4.7, behind only Anthropic/OpenAI; 1M-context version said to be days away. Closed beta, not open weights.",
+      "engagement": 0,
+      "posts": [
+        {
+          "url": "https://x.com/elonmusk/status/2138440381725319215",
+          "author": "elonmusk"
+        },
+        {
+          "url": "https://x.com/ArtificialAnlys/status/2138740972381184323",
+          "author": "ArtificialAnlys"
         }
       ]
     }
